@@ -1,0 +1,51 @@
+{
+  "students": [
+    {
+      "id": "2490",
+      "msv": "11235555",
+      "name": "Nguyễn Thu Diệp",
+      "email": "11234@st.neu.edu.vn"
+    },
+    {
+      "id": "e3d3",
+      "msv": "11235620",
+      "name": "Trịnh Yến Linh",
+      "email": "11235620@st.neu.edu.vn"
+    },
+    {
+      "id": "2f0b",
+      "msv": "11234567",
+      "name": "Trần Đăng Duy",
+      "email": "11234567@st.neu.edu.vn"
+    },
+    {
+      "id": "8492",
+      "msv": "11235678",
+      "name": "Kanis",
+      "email": "11235678@st.neu.edu.vn"
+    }
+  ],
+  "account": [
+    {
+      "userName": "admin",
+      "password": "123456",
+      "id": "69ea"
+    },
+    {
+      "id": "8d8a",
+      "maSinhVien": "11235620",
+      "name": "Trịnh Yến Linh",
+      "email": "11235620@st.neu.edu.vn",
+      "password": "yenlinh1910@",
+      "confirmpassword": "yenlinh1910@"
+    },
+    {
+      "id": "9010",
+      "maSinhVien": "11235555",
+      "name": "Nguyễn Thu Diệp",
+      "email": "11235555@st.neu.edu.vn",
+      "password": "nguyenthudiep",
+      "confirmpassword": "nguyenthudiep"
+    }
+  ]
+}
